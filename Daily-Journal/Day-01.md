@@ -1,77 +1,118 @@
-# DAY 01 – FULL STACK DEVELOPMENT
+# Day 01 – Full Stack Development Learning Journal
 
-**Date:** 14 December 2026
+**Date:** 14 December 2026  
+**Topic:** Introduction and Installation of Full Stack Development Technologies
 
-## 1. Aim / Objective
+## 1. Objective
 
-To study the basic concepts of Full Stack Development technologies, understand their applications, and set up the required development environment by installing the necessary tools.
+To understand the fundamentals of Full Stack Development and install the required software tools for frontend development, backend development, and database management.
 
-## 2. Technologies Studied
+## 2. Technologies Learned
 
-### 1. Node.js
-Node.js is a JavaScript runtime environment that allows JavaScript code to execute outside the browser. It is mainly used for server-side development.
+1. **Node.js**
+   - Node.js is an open-source, cross-platform JavaScript runtime environment.
+   - It allows JavaScript code to execute outside a web browser.
+   - It is commonly used for server-side programming and backend development.
+   - It provides the npm (Node Package Manager) tool to install and manage project dependencies.
+   - Installed Node.js and verified its version using the terminal.
 
-### 2. Express.js
-Express.js is a web application framework for Node.js. It simplifies backend development and helps create web servers and REST APIs.
+2. **Express.js**
+   - Express.js is a lightweight web application framework for Node.js.
+   - It is used to create web servers, REST APIs, and backend applications.
+   - It handles HTTP requests and responses through routes and middleware.
+   - It simplifies backend development by providing a structured way to manage server operations.
+   - Created a basic Express server and tested it using a web browser.
 
-### 3. React.js
-React.js is a JavaScript library used to develop interactive and reusable user interfaces.
+3. **React.js**
+   - React.js is an open-source JavaScript library used for building user interfaces.
+   - It follows a component-based architecture, allowing applications to be divided into reusable components.
+   - It uses JSX to combine JavaScript and HTML-like syntax.
+   - React supports dynamic user interfaces and efficient UI updates.
+   - Created a React project using Vite and started its development server.
 
-### 4. Angular
-Angular is a frontend web development framework used to build dynamic and structured web applications.
+4. **Angular**
+   - Angular is a TypeScript-based web application framework developed by Google.
+   - It is used to build dynamic and structured web applications.
+   - It supports components, services, routing, and dependency injection.
+   - Angular CLI helps developers create, configure, and manage Angular projects.
+   - Installed Angular CLI and created a new Angular practice project.
 
-### 5. MongoDB
-MongoDB is a NoSQL database that stores information in flexible, document-oriented formats.
+5. **MongoDB**
+   - MongoDB is an open-source NoSQL document-oriented database.
+   - It stores information in flexible BSON documents instead of traditional relational tables.
+   - Data is organised into databases and collections.
+   - It supports flexible data structures and is commonly used in modern web applications.
+   - Installed MongoDB Community Server and MongoDB Compass for database management.
 
-## 3. Practical Work Performed
+## 3. Installation and Practical Work
 
-- Studied the purpose and applications of the five technologies.
-- Installed Node.js on the Windows system.
-- Verified Node.js installation using the terminal.
-- Checked the npm installation.
-- Encountered and troubleshot a PowerShell execution policy issue.
+### A. Node.js and npm
+- Installed Node.js and npm.
+- Verified Node.js version: `v26.15.0`.
+- Verified npm version: `11.21.3`.
 
-## 4. System Configuration
+### B. Express.js
+- Created an Express practice project.
+- Initialized the project using `npm init -y`.
+- Installed Express.js (`v5.3.0`).
+- Created a basic server using `server.js`.
+- Successfully ran the server at `http://localhost:3000`.
+- Verified the output in the browser.
 
-| Component | Version / Details |
-|---|---|
-| Operating System | Windows |
-| Code Editor | Visual Studio Code |
-| Node.js | v26.15.0 |
-| npm | 11.21.3 |
-| Terminal | PowerShell |
+### C. React.js
+- Created a React project using Vite.
+- Selected ESLint during project setup.
+- Started the Vite development server.
+- Development server displayed the local URL `http://localhost:5173`.
 
-## 5. Observation
+### D. Angular
+- Installed Angular CLI globally.
+- Created a new Angular project named `angular-practice`.
+- Selected CSS as the stylesheet option.
+- Disabled SSR and SSG.
+- Skipped AI tool integration.
 
-During the installation process, Node.js was installed successfully. However, when executing the npm command in PowerShell, an execution policy error occurred.
+### E. MongoDB
+- Downloaded and installed MongoDB Community Server.
+- Installed MongoDB Compass for graphical database management.
+- Opened MongoDB Compass.
+- Verified the MongoDB Windows service using PowerShell.
 
-The error was related to PowerShell blocking the execution of the npm.ps1 script.
+## 4. Errors and Troubleshooting
 
-## 6. Troubleshooting
+1. **npm Command Execution Error**
+   - While checking the npm version using `npm -v`, PowerShell displayed a security error because script execution was restricted by the system's execution policy.
+   - The error occurred because PowerShell attempted to execute the `npm.ps1` script.
+   - **Solution:** Used `npm.cmd -v` instead, which successfully displayed the installed npm version.
 
-**Problem:** npm command was not executing in PowerShell.
+2. **Angular CLI Command Execution Error**
+   - While checking the Angular CLI version using `ng version`, PowerShell blocked the execution of the `ng.ps1` script.
+   - This was caused by the same PowerShell execution policy restriction.
+   - **Solution:** Used `ng.cmd` instead of `ng` to execute Angular CLI commands.
 
-**Error:** Running scripts is disabled on this system.
+3. **MongoDB Shell Command Not Recognised**
+   - While checking MongoDB using `mongosh --version`, PowerShell displayed a command-not-recognised error.
+   - This indicated that MongoDB Shell was not available through the system PATH or was not installed.
+   - **Solution:** Verified the MongoDB Server service directly through PowerShell instead.
 
-**Cause:** PowerShell execution policy restrictions.
+4. **MongoDB Server Verification**
+   - Used the PowerShell command `Get-Service MongoDB` to check whether the MongoDB service was active.
+   - The output displayed the service status as `Running`.
+   - This confirmed that MongoDB Community Server was installed and running successfully.
 
-**Solution:** Executed `npm.cmd -v` instead of `npm -v`.
+## 5. Key Observations
 
-**Result:** Successfully obtained npm version 11.21.3.
+- Node.js provides the runtime environment required to execute JavaScript outside the browser.
+- Express.js makes backend server and API development easier.
+- React and Angular provide different approaches to building interactive frontend applications.
+- MongoDB uses a document-oriented structure to store application data.
+- Command-line tools are useful for installing, configuring, and managing development environments.
+- Troubleshooting is an important part of software development and environment setup.
 
-## 7. Learning Outcome
+## 6. Learning Outcome
 
-- Understood the basic roles of Node.js, Express.js, React.js, Angular and MongoDB.
-- Learned how to install and verify Node.js.
-- Understood the role of npm in managing JavaScript packages.
-- Gained practical experience in identifying and resolving a terminal-related issue.
+Successfully explored and installed the basic tools required for Full Stack Development, including Node.js, Express.js, React.js, Angular, and MongoDB. Gained practical experience in project setup, running a basic backend server, starting frontend development servers, verifying database services, and resolving command execution errors.
 
-## 8. Further Work
+---
 
-- Install and configure Express.js.
-- Set up a React development environment.
-- Install Angular CLI.
-- Install MongoDB.
-- Perform basic practical exercises using these technologies.
-
-**Day 01 Status:** In Progress
+**Day 01 Status:** Initial setup and installation completed.
