@@ -1,4 +1,4 @@
-# Day 01 – Full Stack Development Learning Journal
+# Week 02 – Full Stack Development Learning Journal
 
 **Date:** 14 December 2026  
 **Topic:** Introduction and Installation of Full Stack Development Technologies
