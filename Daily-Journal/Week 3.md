@@ -1,4 +1,4 @@
-# WEEK 3 – DAY 1
+# WEEK 3 – 
 **Date:** 21 December 2026
 
 ## Title: Development of Student Record Explorer using JavaScript
